@@ -164,13 +164,6 @@ Long-term vision: integrate AI inference accelerator with the RV32I pipeline cor
 ---
 
 
-## Contribution Binary Clock
-
-<div align="center">
-
-<img src="assets/contribution-binary-clock.svg" width="100%" alt="Binary clock signals switching active GitHub contribution squares from zero to one"/>
-
-
 
 </div>
 
